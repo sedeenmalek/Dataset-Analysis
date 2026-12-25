@@ -1,1 +1,21 @@
-* \# Dataset Analysis: Student Performance Factors* * \## Dataset Source* Kaggle - Student Performance Factors (data/StudentPerformanceFactors.csv).* * \## How to Run* py analysis.py* * \## Requirements* &#x20;- Python 3.x with `pandas` and `numpy`.* * \## Key Findings* &#x20;- Cleaning missing categorical values (Teacher\_Quality, Parental\_Education\_Level, Distance\_from\_Home) with the mode preserved all rows while documenting each column's strategy.* &#x20;- Filtering students with Hours\_Studied >= 20 and Attendance >= 85 isolates high-effort profiles, and Score\_Per\_Study\_Hour highlights top efficiency cases.* &#x20;-Grouping Exam\_Score by Teacher\_Quality and computing NumPy statistics (mean, std, max, argmax, z-score normalization) summarizes score spread across the dataset.* &#x20;- Note on dispersion: Pandas uses sample standard deviation by default (ddof=1), whereas NumPy uses population standard deviation (ddof=0).* * \## Limitation* The dataset reflects observational/self-reported school attributes and does not prove causal effects on exam outcomes without controlling for unmeasured factors.* 
+# Dataset Analysis: Student Performance Factors
+
+## Overview
+Python data analysis project evaluating student performance factors using `pandas` and `numpy`, organized with Git branching, commit history tracking, and GitHub synchronization.
+
+## Repository Structure
+- `data/StudentPerformanceFactors.csv`: Source dataset.
+- `analysis.py`: Data loading, cleaning, filtering, feature engineering, grouping, and NumPy statistical analysis.
+- `README.md`: Project documentation, methodology, findings, and limitations.
+- `.gitignore`: Ignores `__pycache__/`, `*.pyc`, `.venv/`, and `.env`.
+
+## Dataset Source
+Kaggle - Student Performance Factors (`data/StudentPerformanceFactors.csv`).
+
+## Requirements
+- Python 3.x (`pandas`, `numpy`).
+
+## How to Run
+```bash
+py analysis.py
+
